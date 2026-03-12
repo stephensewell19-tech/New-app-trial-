@@ -1,0 +1,155 @@
+/* Tile Rack Styles */
+.tile-rack {
+  position: relative;
+  padding: 12px 16px;
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  border: 2px solid rgba(255, 255, 255, 0.05);
+  width: 100%;
+  max-width: 500px;
+}
+
+.tile-rack.swap-mode {
+  border-color: rgba(0, 210, 255, 0.4);
+}
+
+.tile-rack.forge-mode {
+  border-color: rgba(155, 89, 182, 0.4);
+}
+
+.rack-tiles {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.rack-tile {
+  width: 52px;
+  height: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  background: var(--tile-bg);
+  border: 2px solid var(--tile-border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+  font-family: inherit;
+  color: inherit;
+}
+
+.rack-tile:hover:not(:disabled) {
+  transform: translateY(-4px);
+  border-color: var(--accent-primary);
+  box-shadow: 0 4px 12px rgba(233, 69, 96, 0.2);
+}
+
+.rack-tile.selected {
+  transform: translateY(-6px);
+  border-color: var(--tile-selected);
+  box-shadow: 0 4px 16px rgba(0, 210, 255, 0.3);
+  background: rgba(0, 210, 255, 0.1);
+}
+
+.rack-tile.placed {
+  opacity: 0.25;
+  transform: none;
+  cursor: default;
+}
+
+.rack-tile.wild {
+  border-color: var(--accent-gold);
+}
+
+/* Forged tile styles */
+.rack-tile.forged-common {
+  border-color: var(--accent-cyan);
+  background: linear-gradient(135deg, var(--tile-bg), rgba(0, 210, 255, 0.1));
+}
+
+.rack-tile.forged-uncommon {
+  border-color: var(--accent-purple);
+  background: linear-gradient(135deg, var(--tile-bg), rgba(155, 89, 182, 0.1));
+}
+
+.rack-tile.forged-rare {
+  border-color: var(--accent-primary);
+  background: linear-gradient(135deg, var(--tile-bg), rgba(233, 69, 96, 0.15));
+  animation: glow 2s ease-in-out infinite;
+}
+
+.rack-tile-letter {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--tile-text);
+  line-height: 1;
+}
+
+.rack-tile-value {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--tile-value);
+}
+
+.forged-indicator {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  font-size: 0.6rem;
+  color: var(--accent-purple);
+}
+
+.rack-mode-label {
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 2px 12px;
+  border-radius: 10px;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.swap-label {
+  background: var(--accent-cyan);
+  color: var(--bg-primary);
+}
+
+.forge-label {
+  background: var(--accent-purple);
+  color: white;
+}
+
+/* Swap mode tile styling */
+.swap-mode .rack-tile.selected {
+  border-color: var(--accent-cyan);
+  box-shadow: 0 4px 16px rgba(0, 210, 255, 0.3);
+  background: rgba(0, 210, 255, 0.15);
+}
+
+/* Forge mode tile styling */
+.forge-mode .rack-tile.selected {
+  border-color: var(--accent-purple);
+  box-shadow: 0 4px 16px rgba(155, 89, 182, 0.3);
+  background: rgba(155, 89, 182, 0.15);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .rack-tile {
+    width: 42px;
+    height: 50px;
+  }
+
+  .rack-tile-letter {
+    font-size: 1rem;
+  }
+
+  .rack-tiles {
+    gap: 5px;
+  }
+}

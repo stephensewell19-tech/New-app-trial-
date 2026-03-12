@@ -1,0 +1,80 @@
+/* Game Over Modal */
+.game-over-modal {
+  width: 90%;
+  max-width: 420px;
+  text-align: center;
+  overflow: hidden;
+  padding: 0;
+}
+
+.game-over-banner {
+  padding: 32px 24px 24px;
+  position: relative;
+}
+
+.game-over-banner.winner {
+  background: linear-gradient(135deg, rgba(255, 201, 71, 0.15), rgba(233, 69, 96, 0.1));
+}
+
+.game-over-banner.loser {
+  background: linear-gradient(135deg, rgba(155, 89, 182, 0.1), rgba(15, 52, 96, 0.15));
+}
+
+.game-over-icon {
+  font-size: 3.5rem;
+  margin-bottom: 8px;
+}
+
+.game-over-subtitle {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin-top: 4px;
+}
+
+.final-scores {
+  padding: 20px 24px;
+}
+
+.final-scores h3 {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+  font-family: 'Inter', sans-serif;
+}
+
+.final-score-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  margin-bottom: 6px;
+  background: var(--bg-secondary);
+}
+
+.final-score-row.winner-row {
+  background: rgba(255, 201, 71, 0.1);
+  border: 1px solid rgba(255, 201, 71, 0.2);
+}
+
+.final-score-rank {
+  font-size: 1.3rem;
+}
+
+.final-score-name {
+  flex: 1;
+  text-align: left;
+  font-weight: 600;
+}
+
+.final-score-value {
+  font-family: 'Fredoka One', cursive;
+  font-size: 1.4rem;
+  color: var(--accent-gold);
+}
+
+.game-over-actions {
+  padding: 16px 24px 24px;
+}

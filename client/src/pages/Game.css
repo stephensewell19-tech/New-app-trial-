@@ -1,0 +1,124 @@
+/* Game Page Styles */
+.game-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-primary);
+}
+
+.game-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.game-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.tiles-remaining {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  background: var(--bg-card);
+  padding: 4px 12px;
+  border-radius: 12px;
+}
+
+.turn-indicator {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  padding: 6px 16px;
+  border-radius: 20px;
+  background: var(--bg-card);
+}
+
+.turn-indicator.my-turn {
+  color: var(--accent-gold);
+  background: rgba(255, 201, 71, 0.12);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.game-layout {
+  display: flex;
+  flex: 1;
+  gap: 16px;
+  padding: 16px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.game-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  max-width: 620px;
+}
+
+.game-error {
+  padding: 8px 16px;
+  background: rgba(233, 69, 96, 0.15);
+  border: 1px solid rgba(233, 69, 96, 0.3);
+  border-radius: var(--radius-md);
+  color: var(--accent-primary);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.action-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 8px;
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  width: 100%;
+}
+
+.action-hint {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  flex: 1;
+  text-align: center;
+}
+
+.secondary-actions {
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 900px) {
+  .game-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .game-header {
+    padding: 8px 12px;
+  }
+
+  .game-layout {
+    padding: 8px;
+  }
+
+  .action-bar {
+    gap: 6px;
+  }
+
+  .action-bar .btn {
+    padding: 8px 12px;
+    font-size: 0.8rem;
+  }
+}
