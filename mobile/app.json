@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "LexiClash",
+    "slug": "lexiclash",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0f0e17",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.lexiclash.app",
+      "buildNumber": "1.0.0",
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true
+        }
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0f0e17"
+      },
+      "package": "com.lexiclash.app",
+      "versionCode": 1
+    },
+    "plugins": [
+      "expo-haptics"
+    ]
+  }
+}
